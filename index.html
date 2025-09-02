@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do's</h1>
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="E.g. Pay bills"/>
+      <input type="datetime-local" id="dateInput"/>
+      <button id="addBtn">+</button>
+    </div>
+
+    <label for="filter">Filter:</label>
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="done">Done</option>
+      <option value="notdone">Not Done</option>
+    </select>
+
+    <ul id="taskList"></ul>
+
+    <button id="toggleMode">🌙 Toggle Mode</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
